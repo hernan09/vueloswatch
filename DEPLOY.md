@@ -18,6 +18,9 @@
 | Start Command | `npm start` |
 | Instance type | **Free** |
 
+> Si el Root Directory es `backend`, **no** uses `npm run build` en la raíz: el build debe ser exactamente `npm install` dentro de `backend`.  
+> Si ves `Cannot find package 'express'`, faltó instalar deps en `backend` → fijá esos comandos y redeploy.
+
 5. Create Web Service  
 6. Cuando termine, copiá la URL (`https://vueloswatch-api.onrender.com` o similar)  
 7. Probá: `https://TU_URL/health`
