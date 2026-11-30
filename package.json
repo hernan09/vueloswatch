@@ -12,6 +12,6 @@
     "install:all": "npm --prefix backend install && npm --prefix web install && npm --prefix mobile install"
   },
   "engines": {
-    "node": "20.x"
+    "node": "26.x"
   }
 }
